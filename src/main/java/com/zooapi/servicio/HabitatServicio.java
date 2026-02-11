@@ -1,0 +1,15 @@
+package com.zooapi.servicio;
+
+import com.zooapi.repositorio.HabitatRepositorio;
+import org.springframework.stereotype.Service;
+
+@Service
+public class HabitatServicio {
+    private final HabitatRepositorio habitatRepositorio;
+
+
+    public HabitatServicio(HabitatRepositorio habitatRepositorio) {
+        this.habitatRepositorio = habitatRepositorio;
+    }//son más como envoltorios o capas que tienen función, más que instancia
+
+}
